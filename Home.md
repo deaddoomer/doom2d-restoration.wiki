@@ -4,7 +4,7 @@ All sources are based on source code of Doom2D v1.35 published by its original p
 Branches with ***_rev** postfix includes hacks to build binaries almost identical to original binaries. \
 Use them only if you need to compare original binaries with binaries builded from source. Don't use this branches for source-ports.
 
-All sources are buildable, every branch have build instructions in README.TXT \
+All sources are buildable, every branch have build instructions in README.TXT
 
 **Useful links:** \
 1 - [Original sources of Doom2D v1.35](https://web.archive.org/web/20050217034708/http://www.gaijin.ru/projects/doom2d.htm) \
